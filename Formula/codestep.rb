@@ -1,20 +1,20 @@
 class Codestep < Formula
   desc "Interactive GPU-accelerated coding courses built with Rust and GPUI (pre-alpha)"
   homepage "https://github.com/saeedhosam/codestep"
-  version "0.1.0"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/saeedhosam/codestep/releases/download/v0.1.0/codestep-v0.1.0-aarch64-macos.tar.gz"
-      sha256 "a186f7b5b19637417db4cb23c434278701cb3c0b2607f444042168ec3d02842f"
+      url "https://github.com/saeedhosam/codestep/releases/download/v0.1.5/codestep-v0.1.5-aarch64-macos.tar.gz"
+      sha256 "84e0a2eb2c9080a969caed619e600c0dfa4cb8b64f9bc727a5f56c1812d759b5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/saeedhosam/codestep/releases/download/v0.1.0/codestep-v0.1.0-x86_64-linux.tar.gz"
-      sha256 "3bfa0f00f9afd97162720122b49b04be8a3defd64d99a43e9b74db5af126d23f"
+      url "https://github.com/saeedhosam/codestep/releases/download/v0.1.5/codestep-v0.1.5-x86_64-linux.tar.gz"
+      sha256 "e5719800f62b5f0ab83356c45777e740c3c8ed6d89239f1efcbe5e64958a7ec5"
     end
   end
 
